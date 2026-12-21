@@ -43,7 +43,7 @@
 
 try:
     a=int(input("Enter a value:"))
-    b=int(input("Enter a value:"))
+    b=int(input("Enter a value:"))1
     res=a/b
     print(res)
 except Exception as e:
