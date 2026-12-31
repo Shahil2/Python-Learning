@@ -11,3 +11,15 @@ c1=Car()
 c1.getset='BMW'
 res=c1.getset
 print(res)
+
+# class person:
+#     def __init__(self):
+#         self.name='a'
+#     def display(self):
+#         print('Inside display1')
+#     def display(self):
+#         print('Inside display2')
+# p1=person()
+# print(p1.name)
+# p1.display()
+# p1.display()
